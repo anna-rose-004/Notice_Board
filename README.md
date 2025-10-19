@@ -35,6 +35,7 @@ This project allows administrators to efficiently post, update, and manage notic
 ---
 
 ##  Project Structure
+```
 Notice_Board/
 │
 ├── includes/
@@ -50,3 +51,4 @@ Notice_Board/
 ├── add_notice.php # Form to create a new notice
 ├── edit_notice.php #To edit notice
 ├── delete_notice #to delete notice
+```
