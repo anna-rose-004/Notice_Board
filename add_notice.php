@@ -1,6 +1,6 @@
 <<?php
 session_start();
-require __DIR__ . '/includes/db.php'; 
+require __DIR__ . '/includes/db.php';
 
 // TEMPORARY: simulate admin login for testing
 $_SESSION['admin_id'] = 1;
